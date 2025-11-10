@@ -1,0 +1,87 @@
+[
+  {
+    "title": "Aurora Wireless Headphones",
+    "slug": "aurora-wireless-headphones",
+    "shortDescription": "Immersive over-ear audio with hybrid noise cancellation.",
+    "brand": "Aurora",
+    "description": "Experience studio-grade audio with Aurora wireless headphones. Featuring hybrid active noise cancellation, 30-hour battery life, and plush memory foam cushions for all-day comfort.",
+    "price": 199.99,
+    "currency": "USD",
+    "categorySlug": "audio",
+    "images": [
+      "https://images.unsplash.com/photo-1517524206127-48bbd363f5c4?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1515202913167-d9a698095ebc?auto=format&fit=crop&w=1600&q=80"
+    ],
+    "stock": 25,
+    "variants": [
+      { "sku": "AURORA-BK", "color": "Black", "stock": 15 },
+      { "sku": "AURORA-SL", "color": "Silver", "stock": 10 }
+    ],
+    "rating": 4.6,
+    "reviewsCount": 184
+  },
+  {
+    "title": "Lumen Smart Lamp",
+    "slug": "lumen-smart-lamp",
+    "shortDescription": "Adaptive lighting scenes with voice assistant integration.",
+    "brand": "Lumen",
+    "description": "Set the mood instantly with the Lumen smart lamp. Use the companion app or your favorite voice assistant to choose from millions of colors, dynamic routines, and warm-to-cool white light.",
+    "price": 89.5,
+    "currency": "USD",
+    "categorySlug": "home",
+    "images": [
+      "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=1600&q=80"
+    ],
+    "stock": 40,
+    "rating": 4.4,
+    "reviewsCount": 96
+  },
+  {
+    "title": "Traverse Hiking Backpack",
+    "slug": "traverse-hiking-backpack",
+    "shortDescription": "Weather-resistant pack with ergonomic support.",
+    "brand": "Traverse",
+    "description": "Built for demanding expeditions, the Traverse hiking backpack features a ventilated suspension system, modular storage compartments, and waterproof zippers to keep your essentials safe.",
+    "price": 149.0,
+    "currency": "USD",
+    "categorySlug": "outdoors",
+    "images": [
+      "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80"
+    ],
+    "stock": 18,
+    "rating": 4.7,
+    "reviewsCount": 132
+  },
+  {
+    "title": "Pulse Fitness Tracker",
+    "slug": "pulse-fitness-tracker",
+    "shortDescription": "Track workouts, sleep, and recovery insights.",
+    "brand": "Pulse",
+    "description": "Stay motivated with the Pulse fitness tracker. Monitor heart rate, stress, sleep stages, and guided workouts with a vibrant AMOLED display and 7-day battery life.",
+    "price": 129.99,
+    "currency": "USD",
+    "categorySlug": "wearables",
+    "images": [
+      "https://images.unsplash.com/photo-1523475472560-d2df97ec485c?auto=format&fit=crop&w=1600&q=80"
+    ],
+    "stock": 30,
+    "rating": 4.3,
+    "reviewsCount": 211
+  },
+  {
+    "title": "BrewMaster Coffee Maker",
+    "slug": "brewmaster-coffee-maker",
+    "shortDescription": "Programmable brewer with built-in grinder.",
+    "brand": "BrewMaster",
+    "description": "Wake up to barista-grade coffee with the BrewMaster. Customize grind size, brew strength, and scheduling with intuitive controls and thermal carafe technology.",
+    "price": 249.99,
+    "currency": "USD",
+    "categorySlug": "kitchen",
+    "images": [
+      "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1600&q=80"
+    ],
+    "stock": 12,
+    "rating": 4.5,
+    "reviewsCount": 157
+  }
+]

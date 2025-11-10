@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Audio",
+    "slug": "audio",
+    "description": "Speakers, headphones, and accessories for immersive sound."
+  },
+  {
+    "name": "Home",
+    "slug": "home",
+    "description": "Modern decor and smart home essentials for every room."
+  },
+  {
+    "name": "Outdoors",
+    "slug": "outdoors",
+    "description": "Adventure-ready gear to explore the outside world."
+  },
+  {
+    "name": "Wearables",
+    "slug": "wearables",
+    "description": "Trackers and wearable tech that keep up with your lifestyle."
+  },
+  {
+    "name": "Kitchen",
+    "slug": "kitchen",
+    "description": "Premium appliances and tools for culinary creativity."
+  }
+]
